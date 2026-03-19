@@ -1,0 +1,3 @@
+Electrical rooms should not be located near water sources because moisture increases safety risks for electrical equipment. If a room is close to water, the planning decision should normally be rejection until the risk is removed.
+
+Maintenance access should also be available so technicians can inspect and service equipment safely. Restricted access may create safety and operational problems even if other room dimensions are acceptable.

@@ -1,0 +1,27 @@
+{
+  "_comment": "Planning rules for evaluating electrical room suitability.",
+  "rules": {
+    "minimum_room_area": {
+      "value": 8.0,
+      "unit": "square meters",
+      "description": "The room must have a minimum floor area of 8 square meters."
+    },
+    "minimum_room_height": {
+      "value": 2.5,
+      "unit": "meters",
+      "description": "The room must have a minimum ceiling height of 2.5 meters."
+    },
+    "ventilation_required": {
+      "value": true,
+      "description": "Adequate ventilation must be available to prevent overheating of electrical equipment."
+    },
+    "water_proximity_allowed": {
+      "value": false,
+      "description": "The room must NOT be near a water source due to safety regulations for electrical installations."
+    },
+    "maintenance_access_required": {
+      "value": true,
+      "description": "The room must have sufficient maintenance access for safe servicing of electrical equipment."
+    }
+  }
+}

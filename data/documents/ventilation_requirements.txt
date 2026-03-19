@@ -1,0 +1,3 @@
+Ventilation is an important requirement for electrical rooms because equipment can generate heat during operation. A planning review should confirm that ventilation is available before the room is approved.
+
+If ventilation is missing or not confirmed, the room should be treated as non-compliant until the design is updated. The goal is to reduce overheating risk and improve operational safety.

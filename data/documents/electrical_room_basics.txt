@@ -1,0 +1,3 @@
+Electrical rooms should provide enough floor area for safe equipment placement, movement, and maintenance work. In this sample project, a minimum room area of 8 square meters is used as a planning baseline.
+
+The room should also provide a minimum ceiling height of 2.5 meters. Adequate size helps reduce congestion and improves service access for technicians.

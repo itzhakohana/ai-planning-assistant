@@ -1,0 +1,107 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF2FF"/>
+      <stop offset="1" stop-color="#F8FBFF"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2A4A"/>
+      <stop offset="1" stop-color="#223A68"/>
+    </linearGradient>
+    <filter id="shadow" x="120" y="84" width="960" height="560" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="20"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.113725 0 0 0 0 0.164706 0 0 0 0 0.290196 0 0 0 0.18 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <circle cx="1010" cy="112" r="160" fill="#D9E7FF"/>
+  <circle cx="182" cy="620" r="120" fill="#E2EEFF"/>
+
+  <text x="120" y="110" fill="#1B2A4A" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700">
+    AI Planning Assistant
+  </text>
+  <text x="120" y="150" fill="#51627F" font-family="Segoe UI, Arial, sans-serif" font-size="22">
+    Local desktop app for room evaluation and planning document Q&amp;A
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="160" y="130" width="880" height="470" rx="24" fill="white"/>
+    <rect x="160" y="130" width="880" height="72" rx="24" fill="url(#header)"/>
+    <rect x="160" y="178" width="880" height="24" fill="url(#header)"/>
+
+    <text x="200" y="173" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">
+      AI Planning Assistant
+    </text>
+    <text x="200" y="194" fill="#D6E4FF" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+      Room evaluation and local planning document search
+    </text>
+
+    <rect x="196" y="232" width="200" height="42" rx="12" fill="#EAF2FF"/>
+    <rect x="410" y="232" width="200" height="42" rx="12" fill="#F3F6FB"/>
+    <text x="250" y="259" fill="#1B2A4A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">
+      Room Evaluation
+    </text>
+    <text x="471" y="259" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">
+      Planning Q&amp;A
+    </text>
+
+    <rect x="196" y="300" width="330" height="248" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="220" y="332" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      ROOM DETAILS
+    </text>
+    <text x="220" y="372" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="16">Room Area</text>
+    <rect x="346" y="352" width="92" height="34" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="378" y="374" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="15">10</text>
+    <text x="450" y="374" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="14">sq m</text>
+
+    <text x="220" y="420" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="16">Room Height</text>
+    <rect x="346" y="400" width="92" height="34" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="382" y="422" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="15">3</text>
+    <text x="450" y="422" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="14">m</text>
+
+    <text x="220" y="470" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      ROOM CONDITIONS
+    </text>
+    <rect x="220" y="490" width="16" height="16" rx="4" fill="#2563EB"/>
+    <text x="246" y="503" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="15">Ventilation available</text>
+    <rect x="220" y="518" width="16" height="16" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="246" y="531" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="15">Near water source</text>
+
+    <rect x="550" y="300" width="454" height="248" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="574" y="332" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      RESULT
+    </text>
+    <text x="574" y="374" fill="#16A34A" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">
+      APPROVED
+    </text>
+    <line x1="574" y1="396" x2="974" y2="396" stroke="#E2E8F0"/>
+    <text x="574" y="426" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      EXPLANATION
+    </text>
+    <text x="574" y="456" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="15">
+      The room meets the main planning requirements.
+    </text>
+    <text x="574" y="482" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="15">
+      Ventilation is available, the room is not near water,
+    </text>
+    <text x="574" y="508" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="15">
+      and the size is above the minimum baseline.
+    </text>
+
+    <rect x="196" y="566" width="176" height="18" rx="9" fill="#DBEAFE"/>
+    <rect x="392" y="558" width="166" height="34" rx="12" fill="#2563EB"/>
+    <text x="437" y="580" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+      Check Room
+    </text>
+  </g>
+
+  <text x="120" y="654" fill="#51627F" font-family="Segoe UI, Arial, sans-serif" font-size="20">
+    GitHub-ready preview for a student AI / automation portfolio project
+  </text>
+</svg>

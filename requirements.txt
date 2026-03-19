@@ -1,0 +1,11 @@
+# ============================================================
+# requirements.txt — AI Planning Assistant
+# ============================================================
+# This project uses ONLY the Python standard library by default.
+# Tkinter is included with Python on Windows — no pip install needed.
+#
+# OPTIONAL: Uncomment the line below if you want AI-powered
+# explanations via OpenAI. Also add your API key in config.py.
+# ============================================================
+
+# openai>=1.0.0
