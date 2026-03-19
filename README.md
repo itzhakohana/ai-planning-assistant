@@ -7,7 +7,7 @@ A small Python desktop application for electrical room planning. It combines two
 
 The project uses `Tkinter`, local `JSON` and `.txt` files, and a simple modular structure that is easy to run in Visual Studio.
 
-![AI Planning Assistant Preview](/C:/Users/DELL/Downloads/ai-planning-assistant/assets/app-preview.svg)
+![AI Planning Assistant Demo](/C:/Users/DELL/Downloads/ai-planning-assistant/assets/app-demo-real.gif)
 
 ## Short implementation plan
 
